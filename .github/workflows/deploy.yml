@@ -9,7 +9,8 @@ on:
         type: boolean
         default: false
   schedule:
-    - cron: '17 16 * * 2'
+    - cron: '23 16 * * 2' # Tuesday primary
+    - cron: '43 21 * * 3' # Wednesday recovery for missed runs or late brackets
 
 permissions:
   contents: read
