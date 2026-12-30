@@ -113,7 +113,7 @@ node scripts/build.mjs preview.html
 
 ## Update the scores
 
-GitHub Actions schedules a refresh on Tuesdays at 16:17 UTC (9:17 a.m. Denver in winter and 10:17 a.m. in summer). To run early, open **Actions → Jet Lag Pages → Run workflow** on main and tick the refresh box. Leave it unchecked to rebuild from the saved data. The workflow runs the tests and build before committing any refreshed snapshots. A failed refresh leaves the last published site in place. Review the failed step for league changes, official score corrections or missing games.
+GitHub Actions schedules the primary refresh on Tuesdays at 16:23 UTC (9:23 a.m. Denver in winter and 10:23 a.m. in summer), plus a Wednesday catch-up at 21:43 UTC (2:43 p.m. Denver in winter and 3:43 p.m. in summer) for late or missed updates. Both run the same serialized, validated import and deployment. A catch-up never overrides unsettled Sleeper brackets. To run early, open **Actions → Jet Lag Pages → Run workflow** on main and tick the refresh box. Leave it unchecked to rebuild from the saved data. The workflow runs the tests and build before committing any refreshed snapshots. A failed refresh leaves the last published site in place. Review the failed step for league changes, official score corrections or missing games.
 
 For a local import on a branch, run these commands. The [Sleeper API](https://docs.sleeper.com/) player directory is large. The importer loads it once for both leagues. Avoid repeated imports on the same day.
 
